@@ -82,11 +82,15 @@ I develop finite elements that remain accurate and stable under bending,
 transverse shear, material nonlinearity and mesh distortion. This includes the
 nodally integrated plate element (NIPE), patch-averaged assumed-strain elements
 (PASE), the Q4RS Reissner–Mindlin shell, and beam elements with semi-rigid
-connections.
+connections. Alongside the elements themselves, the reference problems they are
+measured against: the barrel vault, or Scordelis–Lo roof, the standard
+verification benchmark for shell formulations, is the subject of a recent paper
+with Petr Krysl and of a [companion Julia implementation](https://github.com/PetrKryslUCSD/ScordelisLoRoofBenchmark.jl).
 
 **Selected work:** [The NIPE-based nine-node plate element (2012)](https://doi.org/10.1016/j.finel.2012.04.004);
 [PASE elements for stress analysis (2012)](https://doi.org/10.1002/nme.4264);
 [the Q4RS shell element (2026)](https://doi.org/10.1016/j.finel.2026.104574);
+[the barrel vault (Scordelis–Lo roof) benchmark (2026)](https://doi.org/10.1016/j.cma.2026.119640);
 [shear-deformable beams with semi-rigid connections (2012)](https://doi.org/10.1016/j.jcsr.2012.07.024).
 
 [FEM shell benchmarks](gallery/2026-02-fem-shell.qmd){.btn .btn-outline-primary .btn-sm}
