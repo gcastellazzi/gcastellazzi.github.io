@@ -1,0 +1,24 @@
+% Lavori gia' pubblicati ma non ancora indicizzati da Scopus.
+%
+% publications.bib deve restare l'export di Scopus cosi' com'e': e' quello che
+% rende replicabili i numeri della pagina Metrics, e ogni nuovo export lo
+% sovrascrive per intero. Una voce aggiunta li' a mano sparirebbe al primo
+% aggiornamento, e nel frattempo falserebbe h-index e conteggi.
+%
+% Le voci di questo file finiscono percio' nella sola pagina Publications.
+% tools/build_publications.py legge entrambi i file e scarta per DOI i doppioni:
+% quando il lavoro compare nell'export di Scopus, la voce qui si puo' cancellare
+% (e se ci si dimentica, non viene comunque elencata due volte).
+
+@ARTICLE{KryslCastellazzi2027,
+	author = {Krysl, P. and Castellazzi, G.},
+	title = {Barrel Vault (aka {Scordelis-Lo} roof) benchmark},
+	year = {2027},
+	journal = {Computer Methods in Applied Mechanics and Engineering},
+	volume = {465},
+	art_number = {119640},
+	doi = {10.1016/j.cma.2026.119640},
+	type = {Article},
+	publication_stage = {Final},
+	source = {Manual}
+}

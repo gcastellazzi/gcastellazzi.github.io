@@ -90,7 +90,7 @@ with Petr Krysl and of a [companion Julia implementation](https://github.com/Pet
 **Selected work:** [The NIPE-based nine-node plate element (2012)](https://doi.org/10.1016/j.finel.2012.04.004);
 [PASE elements for stress analysis (2012)](https://doi.org/10.1002/nme.4264);
 [the Q4RS shell element (2026)](https://doi.org/10.1016/j.finel.2026.104574);
-[the barrel vault (Scordelis–Lo roof) benchmark (2026)](https://doi.org/10.1016/j.cma.2026.119640);
+[the barrel vault (Scordelis–Lo roof) benchmark (2027)](https://doi.org/10.1016/j.cma.2026.119640);
 [shear-deformable beams with semi-rigid connections (2012)](https://doi.org/10.1016/j.jcsr.2012.07.024).
 
 [FEM shell benchmarks](gallery/2026-02-fem-shell.qmd){.btn .btn-outline-primary .btn-sm}

@@ -1,7 +1,8 @@
 <!-- Generato da tools/build_publications.py — non modificare a mano. -->
 
-## Journal articles <span class='pub-count'>57</span>
+## Journal articles <span class='pub-count'>58</span>
 
+- **2027** · P. Krysl and **G. Castellazzi**, "Barrel Vault (aka Scordelis-Lo roof) benchmark," *Computer Methods in Applied Mechanics and Engineering*, vol. 465, art. 119640. [doi:10.1016/j.cma.2026.119640](https://doi.org/10.1016/j.cma.2026.119640) <span class='pub-flag'>not yet in Scopus</span>
 - **2026** · A. M. D’Altri, **G. Castellazzi**, S. Quqa, F. Ubertini, and S. de Miranda, "Structural analysis of a medieval leaning masonry tower considering multi-leaf materials uncertainty," *Structures*, vol. 92. [doi:10.1016/j.istruc.2026.112890](https://doi.org/10.1016/j.istruc.2026.112890)
 - **2026** · N. Lo Presti, K. Abahri, M. S. Ghomchi, P. Stabellini, and **G. Castellazzi**, "Sand-free olive kernel aggregate mortars for sustainable building applications: Mechanical and hygrothermal characterization," *Journal of Building Engineering*, vol. 121. [doi:10.1016/j.jobe.2026.115755](https://doi.org/10.1016/j.jobe.2026.115755)
 - **2026** · M. Chenafi, M. Bourezane, T. Assas, and **G. Castellazzi**, "Computational analysis of functionally graded plates using a strain-based improved FSDT finite element method," *Mechanics Research Communications*, vol. 155. [doi:10.1016/j.mechrescom.2026.104730](https://doi.org/10.1016/j.mechrescom.2026.104730)

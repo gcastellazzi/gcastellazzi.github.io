@@ -30,4 +30,11 @@ Also listed on
 [ORCID](https://orcid.org/0000-0001-5870-5474) ·
 [Scopus](https://www.scopus.com).
 
+::: {.callout-note appearance="simple"}
+A work already published but not yet indexed by Scopus is listed here and
+marked *not yet in Scopus*. It is deliberately left out of the
+[Metrics](metrics.qmd) page, whose figures exist to reproduce the Scopus
+record exactly, and which would otherwise stop matching it.
+:::
+
 {{< include _publications.md >}}

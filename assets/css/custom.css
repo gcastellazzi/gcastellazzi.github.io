@@ -162,3 +162,19 @@ a[href^="https://doi.org"]:hover { opacity: 1; }
   gap: .5rem;
   margin-bottom: .75rem;
 }
+
+/* Lavori gia' pubblicati che Scopus non ha ancora indicizzato: elencati in
+   Publications, esclusi dalle metriche. Il contrasto resta leggibile sia sul
+   tema chiaro sia su quello scuro perche' il colore viene dal tema. */
+.pub-flag {
+  display: inline-block;
+  margin-left: .4rem;
+  padding: .05rem .4rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: .72em;
+  letter-spacing: .02em;
+  opacity: .65;
+  white-space: nowrap;
+  vertical-align: .08em;
+}

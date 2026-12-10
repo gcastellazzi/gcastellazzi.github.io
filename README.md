@@ -27,7 +27,7 @@ su «GitHub Actions», non su un branch). Online su <https://gcastellazzi.github
 |---|---|
 | Bio, home | `index.qmd` |
 | Temi di ricerca | `research.qmd` |
-| Pubblicazioni | `publications.bib` (export da Scopus) — vedi sotto |
+| Pubblicazioni | `publications.bib` (export da Scopus) + `publications-extra.bib` — vedi sotto |
 | Album di immagini | un file in `gallery/` + immagini in `assets/img/` |
 | Post / news | un file in `posts/` |
 | CV breve | `cv.qmd` (inglese), `cv-it.qmd` (italiano) — vedi sotto |
@@ -54,6 +54,21 @@ su «GitHub Actions», non su un branch). Online su <https://gcastellazzi.github
 Il passo 3 lo esegue comunque anche GitHub Actions a ogni push, quindi in locale
 serve solo se vuoi vedere il risultato prima di pubblicare. Il file generato è
 `_publications.md`: non modificarlo a mano, viene sovrascritto.
+
+### Un lavoro pubblicato che Scopus non ha ancora indicizzato
+
+Non aggiungerlo a `publications.bib`: quel file è l'export di Scopus e il
+prossimo export lo sovrascrive, voce compresa. Da lì si calcolano anche le
+metriche, che devono continuare a coincidere con la pagina Scopus.
+
+Mettilo invece in `publications-extra.bib`, nello stesso formato.
+`build_publications.py` legge tutti e due i file, mentre `build_metrics.py`
+legge solo l'export: così la voce compare nell'elenco — con l'etichetta *not
+yet in Scopus* — e non tocca h-index e conteggi.
+
+Quando Scopus la indicizza, togli la voce da `publications-extra.bib`. Se te ne
+dimentichi non succede nulla di male: i doppioni si riconoscono dal DOI, vince
+quella di Scopus, e lo script avvisa che la voce aggiuntiva si può eliminare.
 
 Le voci sono raggruppate per tipologia — journal articles, conference papers,
 book chapters, editorials and letters — in base al campo `type` dell'export

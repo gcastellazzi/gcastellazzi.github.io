@@ -65,13 +65,13 @@ With **Petr Krysl**.
 The longest-running of these collaborations, begun during two post-doctoral
 years at UCSD and still active: shell and plate elements, and locking-free
 displacement formulations with nodal integration. Thirteen joint papers to
-date, the most recent in December 2026.
+date, the most recent in 2027.
 
 Selected joint work:
 
 | Year | |
 |---|---|
-| 2026 | [Barrel vault (aka Scordelis–Lo roof) benchmark](https://doi.org/10.1016/j.cma.2026.119640) — *Computer Methods in Applied Mechanics and Engineering*, not yet in the publications list below |
+| 2027 | [Barrel vault (aka Scordelis–Lo roof) benchmark](https://doi.org/10.1016/j.cma.2026.119640) — *Computer Methods in Applied Mechanics and Engineering* |
 | 2026 | A robust quadrilateral Reissner–Mindlin shell element with six degrees of freedom per node |
 | 2015 | Linear tetrahedral element for problems of plastic deformation |
 | 2014 | Assumed-strain nodally integrated hexahedral element for elastoplastic applications |
