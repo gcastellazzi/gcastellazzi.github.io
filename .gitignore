@@ -4,3 +4,9 @@
 *.log
 
 **/*.quarto_ipynb
+
+# Sottoprodotti di `keep-tex`: Quarto li riscrive a ogni render, foss'anche solo
+# per la data di build. Il sorgente LaTeX che il sito offre in download e' quello
+# in _site/, rigenerato dalla CI a ogni push, non questi.
+/cv.tex
+/cv-it.tex
